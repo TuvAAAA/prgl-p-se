@@ -1,9 +1,10 @@
+from colorama import Fore
 run = True
 bag = []
 print("välkommen rill påsen")
 
 while run:
-    print("Visa innehållet i påsen[V]")
+    print(Fore.CYAN + "Visa innehållet i påsen[V]")
     print("Spara påsen [S]")
     print("Avstula programmet [Q]")
     choice = input("Välj: ")
