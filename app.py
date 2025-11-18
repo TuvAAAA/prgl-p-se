@@ -13,9 +13,12 @@ while run:
     print("Hitta saker [F]")
     print("Gör en switcha rou [R]")
     print("Ta bort något [D]")
+    print("visa numrerad lista[L]")
+
     choice = input("Välj: ")
     if choice.lower()=="v":
         print("visa")
+        
         print(bag)
     elif choice.lower()=="s":
         if len(bag)>=max_items:
@@ -37,7 +40,10 @@ while run:
     elif choice.lower()=="r":
         sv = bag.reverse()
         print(f"{bag}")
+    elif choice.lower()=="l":
+        for i in range(len(bag)):
+            print(f"{i+1}. {bag[i]}")
     else:
         print("Felaktigt kommando, försök igen")
-
+    
 
