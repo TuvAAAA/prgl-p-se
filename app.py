@@ -2,7 +2,7 @@
 run = True
 bag = []
 max_items = 10
-print("välkommen rill påsen")
+print("välkommen till påsen")
 
 
 while run:
